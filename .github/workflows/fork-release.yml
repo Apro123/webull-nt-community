@@ -205,7 +205,7 @@ jobs:
           fi
           title="webull-nt-community ${TAG#v}"
           notes="Community fork release ${TAG#v}. Python wheels, sdist, checksums,"
-          notes+=" and Sigstore provenance only; Rust crates remain upstream 0.68.0"
+          notes+=" and Sigstore provenance only; Rust crates remain upstream 0.69.0"
           notes+=" and are not republished."
           gh release create "$TAG" \
             --repo "$GITHUB_REPOSITORY" \

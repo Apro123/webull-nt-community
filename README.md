@@ -6,8 +6,8 @@
 > Webull product. Webull and NautilusTrader are trademarks of their respective owners.
 
 A public fork of [nautilus_trader](https://github.com/nautechsystems/nautilus_trader) (based on
-upstream release `2.0.0rc9` / Rust crates `0.68.0`) that adds a **Webull market data adapter**.
-This fork's package version is `2.0.0rc9+w.0.1` (`w` = Webull, `0.1` = fork revision on that
+upstream release `2.0.0rc10` / Rust crates `0.69.0`) that adds a **Webull market data adapter**.
+This fork's package version is `2.0.0rc10+w.0.1` (`w` = Webull, `0.1` = fork revision on that
 upstream RC). Everything else is unmodified upstream code. For the engine itself - architecture,
 installation, tutorials, security policy - read the
 [official repository](https://github.com/nautechsystems/nautilus_trader) and the
@@ -85,14 +85,14 @@ For a full wipe of `target/` (and other build dirs), use `make clean-builds`.
 
 Fork versions use a PEP 440 local identifier on top of the upstream Python RC they track:
 
-`{upstream_python_version}+w.{fork_revision}` - for example `2.0.0rc9+w.0.1`.
+`{upstream_python_version}+w.{fork_revision}` - for example `2.0.0rc10+w.0.1`.
 
-Rust workspace crates stay aligned with upstream (`0.68.0` for this release). GitHub Releases for this fork ship **Python wheels + sdist** plus upstream-style sidecars
+Rust workspace crates stay aligned with upstream (`0.69.0` for this release). GitHub Releases for this fork ship **Python wheels + sdist** plus upstream-style sidecars
 (`.sha256`, `.sigstore`, `.intoto.jsonl`, `SHA256SUMS`, `dist-manifest.json`) via the
 `fork-release` workflow (tag push or manual dispatch). Published wheels cover Linux x86_64
 and Windows x86_64 (CPython 3.13 and 3.14). macOS and Linux aarch64 are omitted because
 free-tier runners are reclaimed during release-mode linking; partial sets still publish if
-a runner fails. Rust crates stay on the upstream `0.68.0` line and are
+a runner fails. Rust crates stay on the upstream `0.69.0` line and are
 **not** republished to crates.io from this fork (so there is no `crates-manifest.json`).
 Upstream CI that publishes to PyPI, crates.io, Docker Hub, or `nautilus_docs` is disabled here.
 
